@@ -1,0 +1,13 @@
+python-dotenv
+streamlit
+langchain
+langchain_chroma
+langchain_ollama
+langchain_groq
+langchain_community
+youtube-transcript-api
+yt_dlp
+sentence-transformers
+transformers
+torchvision
+torch
